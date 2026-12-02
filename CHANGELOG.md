@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/kzmshx/youtube-mcp/compare/v0.2.0...v0.2.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump the weekly group across 1 directory with 3 updates ([#19](https://github.com/kzmshx/youtube-mcp/issues/19)) ([9ed13f4](https://github.com/kzmshx/youtube-mcp/commit/9ed13f42815bc5fac1888701b6ffbc7011fced34))
+
 ## [0.2.0](https://github.com/kzmshx/youtube-mcp/compare/v0.1.4...v0.2.0) (2026-11-23)
 
 
